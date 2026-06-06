@@ -22,10 +22,5 @@ The repository includes a sanitized Newman execution report that reflects an end
 - Automation-oriented QA mindset (repeatable, traceable, and maintainable validation)
 - Clear communication of QA outcomes for technical and non-technical audiences
 
-## Suggested Repository Title
+<img width="420" height="397" alt="1" src="https://github.com/user-attachments/assets/2652c04a-fb65-472d-9ffb-9dc996fc6cc7" />
 
-**Automation Testing of APIs via Newman**
-
-## Notes
-
-All files are sanitized for safe sharing.
